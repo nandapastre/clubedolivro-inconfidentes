@@ -69,7 +69,7 @@ Horário: 10h
 Local: Sebo Araxá
 Encontro Gratuito`,
 
-"Frankenstein": `A Ilha do Soldado, com seu último ato de vingança consumado, dissolve-se no nevoeiro. A justiça humana ali chegou ao fim. Mas, e se ao invés de dez estranhos, fossem apenas dois? Um criador e sua criação, pai e filho, ligados por um laço mais profundo que o ódio, trancados numa dança de fuga e perseguição que atravessa continentes? Bem-vindos ao nosso próximo destino: a gótica Europa do final século XVIII, onde a vingança se transforma em reflexão sobre a vida, e o monstro mora dentro de nós.
+"Frankenstein": `A Ilha do Soldado, com seu último ato de vingança consumado, dissolve-se no nevoeiro. A justiça humana ali chegou ao fim. Mas, e se ao invés de dez estranhos, fossem apenas dois? Um criador e sua criação, pai e filho, ligados por um laço mais profundo que o ódio, trancados numa dança de fuga e perseguição que atravessa continentes? Bem-vindos ao nosso próximo destino: a gótica Europa do final do século XVIII, onde a vingança se transforma em reflexão sobre a vida, e o monstro mora dentro de nós.
 
 Nossa próxima leitura é:
 🧟‍♂️ "Frankenstein" 🧟‍♂️
@@ -107,7 +107,7 @@ Horário: 14h
 Local: R. Limírio Afonso - Centro
 Encontro Gratuito`,
 
-"A Pista de Gelo": `Após deixarmos para trás os bares e as esquinas de Belo Horizonte, onde Eduardo Marciano e seus amigos ensaiavam um encontro marcado com o destino que nunca chega, somos lançados à costa deserta da Espanha, à cidade fantasma chamada Z. Lá, em vez de jovens poetas em crise existencial, encontramos exilados latino-americanos, europeus marginais e uma pista de gelo abandonada no meio da ruína. Três narradores — um escritor chileno dono de um bar, um poeta mexicano vigia de um camping e um funcionário publico socialista catalão — se alternam para contar uma história de amor, fracasso e vingança, num romance de Roberto Bolaño onde o mistério importa menos do que o vazio deixado por ele. Se em Sabino a vida é uma espera resignada, em Bolaño a espera é um prelúdio para a catástrofe. Os personagens não debatem poesia ou o futuro; eles sobrevivem. E quando a morte aparece — e ela aparece, logo na primeira página — não é um acidente. É um crime. E o detetive? Ora, nós mesmos.
+"A Pista de Gelo": `Após deixarmos para trás os bares e as esquinas de Belo Horizonte, onde Eduardo Marciano e seus amigos ensaiavam um encontro marcado com o destino que nunca chega, somos lançados à costa deserta da Espanha, à cidade fantasma chamada Z. Lá, em vez de jovens poetas em crise existencial, encontramos exilados latino-americanos, europeus marginais e uma pista de gelo abandonada no meio da ruína. Três narradores — um escritor chileno dono de um bar, um poeta mexicano vigia de um camping e um funcionário público socialista catalão — se alternam para contar uma história de amor, fracasso e vingança, num romance de Roberto Bolaño onde o mistério importa menos do que o vazio deixado por ele. Se em Sabino a vida é uma espera resignada, em Bolaño a espera é um prelúdio para a catástrofe. Os personagens não debatem poesia ou o futuro; eles sobrevivem. E quando a morte aparece — e ela aparece, logo na primeira página — não é um acidente. É um crime. E o detetive? Ora, nós mesmos.
 
 Nossa próxima leitura é
 ⛸️ "A Pista de Gelo" ⛸️
@@ -141,7 +141,7 @@ Um desafio semestral para aqueles leitores que gostam de enfrentar calhamaços e
 
 Neste semestre vamos navegar pela obra que inaugura o gênero Dark Academia!
 
-📜 "A Historia Secreta" 📜
+📜 "A História Secreta" 📜
 de Donna Tartt
 
 Serão 2 encontros para discutir cada parte deste grande livro
@@ -173,6 +173,19 @@ Horário: 14h
 Local: R. Almir Guimarães, 225B
 Encontro Gratuito`,
 
+"O Escravo": `Deixamos para trás o oco da cabeça de Santo Antônio, aquele abrigo de barro e fé fincado no sertão, onde Samuel escutava as preces e os segredos de uma comunidade inteira. Deixamos para trás o milagre da escuta, o refúgio dos santos, a poesia da devoção popular. E seguimos viagem, não mais para dentro de uma estátua, mas para dentro de nós mesmos. Porque há um outro sertão, mais árido e sem santos, onde as paixões não se confessam, apenas se cumprem. Lá, as orações viram ambição, os segredos viram correntes, e cada desejo é uma coleira que a gente mesmo aperta no pescoço. Carolina conhecia esse sertão. Abandonamos o mistério da fé para encarar o mistério do afeto. E descobrimos, sem consolo, que fora da proteção dos santos, somos todos escravos daquilo que desejamos possuir.
+
+Nossa próxima leitura é
+🇧🇷 "O Escravo" 🇧🇷
+de Carolina Maria de Jesus
+
+Venha bater um papo sobre esse marco da literatura brasileira e, depois, apreciar o melhor da Poesia Marginal Araxaense com a galera do Slam do Barraco
+
+Data: 26/09/2026 (Sábado)
+Horário: 14h
+Local: Centro de Referência da Cultura Negra
+Encontro Gratuito`,
+
 "O Hobbit": `Então, num barco perdido que navegava sem mapa nem destino, atravessamos a névoa e chegamos às margens verdes de um mundo antigo. Lá, uma porta redonda se abre numa colina. Lá, um pequeno hobbit fumava seu cachimbo sem imaginar que a aventura bateria à sua porta. Se antes a vida real nos mostrava o peso dos nossos desejos e obsessões, agora o convite é outro: trocar as amarras pelo chamado da estrada, o tédio pela promessa da Montanha Solitária, os dramas da vida urbana pelo chamado da aventura. Abandonamos as amarras humanas para seguir Bilbo Bolseiro por trilhas de anões, magia e perigos ancestrais, descobrindo que, para nos libertarmos das gaiolas que construímos para nós mesmos, às vezes basta o gesto simples de dar o primeiro passo para fora de casa e encarar a sombra do nosso próprio dragão.
 
 Nossa próxima leitura é
@@ -189,7 +202,7 @@ Encontro Gratuito`,
 "O Mestre e a Margarida": `Ao deixarem o aconchegante e inocente Condado, vocês chegaram à Moscou soviética nos anos 30 e aqui o inimigo não é tão previsível quanto um dragão cuspindo fogo sob uma montanha de ouro. Desculpem-me o mau jeito e permitam-me me apresentar: sou um homem de bom gosto e classe, há séculos caminho por aí com meu séquito. Não se preocupem com meu gato falante: tudo se resolve com um bom uísque. O velho Tolkien com seus ingênuos Hobbits iria querer minha derrota, mas aqui eu sou apenas um espectador da hipocrisia, da ganância e da pequenez humana. Aqui, onde a censura e a descrença reinam, há bruxas, um escritor queimando sua obra-prima, um pacto valendo a alma, um baile infernal e uma jornada, não por uma montanha de ouro, por algo raro de verdade: amar sem garantias. Espero que já tenham adivinhado meu nome... o prazer é sempre meu."
 
 Nossa próxima leitura é
-🍷 "O Mestre e Margarida" 🍷
+🍷 "O Mestre e a Margarida" 🍷
 de Mikhail Bulgákov
 
 Venha bater um papo sobre esse marco da literatura soviética!
