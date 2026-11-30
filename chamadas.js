@@ -163,7 +163,7 @@ Encontro Gratuito`,
 "A Cabeça do Santo": `Deixamos para trás o calor sufocante e o tempo circular de Macondo, onde a estirpe dos Buendía parecia condenada a reviver os próprios mitos por um século inteiro, para desembarcar no sertão cearense, onde a aridez da terra é habitada não por fantasmas do passado, mas pela voz e pelos milagres de Santo Antônio. Se na saga colombiana a solidão era um fardo hereditário, aqui, na sombra oca da enorme cabeça de cimento do santo que nunca foi terminada, ela se transforma no refúgio de um jovem peregrino que decide morar dentro da estátua, ouvindo as preces dos fiéis e descobrindo que, entre o delírio e a fé, os milagres mais improváveis são aqueles que inventamos para salvar a nós mesmos.
 
 Nossa próxima leitura é
-🇧🇷 "A Cabeça do Santo" 🇧🇷
+"A Cabeça do Santo"
 de Socorro Acioli
 
 Venha bater um papo sobre esse marco da literatura brasileira!
@@ -176,7 +176,7 @@ Encontro Gratuito`,
 "O Escravo": `Deixamos para trás o oco da cabeça de Santo Antônio, aquele abrigo de barro e fé fincado no sertão, onde Samuel escutava as preces e os segredos de uma comunidade inteira. Deixamos para trás o milagre da escuta, o refúgio dos santos, a poesia da devoção popular. E seguimos viagem, não mais para dentro de uma estátua, mas para dentro de nós mesmos. Porque há um outro sertão, mais árido e sem santos, onde as paixões não se confessam, apenas se cumprem. Lá, as orações viram ambição, os segredos viram correntes, e cada desejo é uma coleira que a gente mesmo aperta no pescoço. Carolina conhecia esse sertão. Abandonamos o mistério da fé para encarar o mistério do afeto. E descobrimos, sem consolo, que fora da proteção dos santos, somos todos escravos daquilo que desejamos possuir.
 
 Nossa próxima leitura é
-🇧🇷 "O Escravo" 🇧🇷
+"O Escravo"
 de Carolina Maria de Jesus
 
 Venha bater um papo sobre esse marco da literatura brasileira e, depois, apreciar o melhor da Poesia Marginal Araxaense com a galera do Slam do Barraco
