@@ -161,7 +161,7 @@ const home=()=>`
   <section class="hero"><div class="dots"></div>
     <div class="ban"><h1><em>Clube de leitura</em><br>Inconfidentes</h1></div>
     <div class="tag ref">Literatura, história e boas conversas.</div>
-    <p>A leitura de novembro é O Mestre e a Margarida, de Mikhail Bulgákov. Em dezembro, o clube fecha o ano com uma dinâmica especial: a retrospectiva de 2026.</p>
+    <p>A leitura atual é ${B[0].t}, de ${B[0].a}.${ENC[0]&&!ENC[0].b?` Antes dela, em ${ENC[0].w.toLowerCase()}, o encontro é a ${ENC[0].t.charAt(0).toLowerCase()+ENC[0].t.slice(1)}.`:""}</p>
     <div class="hacts"><a class="btn" href="https://ig.me/m/clubeinconfidentes" target="_blank" rel="noopener">Quero participar</a><a class="btn k" href="#livro-${slug(B[0].t)}">Ver leitura atual</a></div>
     <p class="join">Encontros presenciais em Araxá, MG. Todo mundo é <span style="white-space:nowrap">bem-vindo</span>: é só mandar uma DM no Instagram para entrar no grupo do WhatsApp.</p>
     <div class="stripes"></div>
@@ -178,7 +178,7 @@ const home=()=>`
 <aside class="right">
   <div class="sh"><h2>Leitura atual</h2></div>
   <div class="cur">${cv(B[0])}<div><h2>${B[0].t}</h2><div class="ref">${B[0].a}</div></div></div>
-  <p>Leitura de novembro de 2026.</p>
+  <p>${B[0].i}</p>
   <a class="btn k" href="#livro-${slug(B[0].t)}">Ver o livro</a>
   <div class="sh"><h2>Próximos encontros</h2><a href="#encontros">Ver todos</a></div>
   <ul class="enc">${ENC.slice(0,3).map(encRow).join("")}</ul>
@@ -224,7 +224,7 @@ const BK=[
 {t:"A Cabeça do Santo",a:"Socorro Acioli",c:"#E10600",s:"anteriores",i:"Lido em agosto de 2026.",en:[["2026-08-30","14h","R. Almir Guimarães, 225B"]]},
 {t:"O Escravo",a:"Carolina Maria de Jesus",c:"#0A3FA8",s:"anteriores",i:"Lido em setembro de 2026.",en:[["2026-09-26","14h","Centro de Referência da Cultura Negra"]]},
 {t:"O Hobbit",a:"J. R. R. Tolkien",c:"#8F0A05",s:"anteriores",i:"Lido em outubro de 2026.",en:[["2026-10-17","14h"]]},
-{t:"O Mestre e a Margarida",a:"Mikhail Bulgákov",c:"#E10600",s:"atual",i:"Leitura de novembro de 2026.",en:[["2026-11-29","14h","Sebo Araxá"]]},
+{t:"O Mestre e a Margarida",a:"Mikhail Bulgákov",c:"#E10600",s:"atual",i:"Lido em novembro de 2026.",en:[["2026-11-29","14h","Sebo Araxá"]]},
 {t:"O Senhor dos Anéis",a:"J. R. R. Tolkien",c:"#0A3FA8",s:"proximas",w:"Desafio Fôlego Literário, 1º semestre de 2027",d:"Desafio Fôlego Literário",i:"Desafio Fôlego Literário do 1º semestre de 2027: a trilogia completa."},
 {t:"A Sangue Frio",a:"Truman Capote",c:"#E10600",s:"proximas",w:"Janeiro de 2027",i:"Leitura de janeiro de 2027."},
 {t:"Flores para Algernon",a:"Daniel Keyes",c:"#111111",s:"proximas",w:"Fevereiro de 2027",i:"Leitura de fevereiro de 2027."},
@@ -232,7 +232,12 @@ const BK=[
 {t:"Capão Pecado",a:"Ferréz",c:"#B30800",s:"proximas",w:"Abril de 2027",i:"Leitura de abril de 2027."},
 {t:"O Homem no Castelo Alto",a:"Philip K. Dick",c:"#444444",s:"proximas",w:"Maio de 2027",i:"Leitura de maio de 2027."},
 {t:"Um Defeito de Cor",a:"Ana Maria Gonçalves",c:"#0C2F7A",s:"proximas",w:"Desafio Fôlego Literário, 2º semestre de 2027",d:"Desafio Fôlego Literário",i:"Desafio Fôlego Literário do 2º semestre de 2027."}];
-B=[BK.find(b=>b.s=="atual"),...BK.filter(b=>b.s=="anteriores").slice(-4).reverse()];
+/* Situação automática de cada livro (s): quando passa o último encontro de um livro,
+   ele vira "anteriores" e o próximo livro do mês vira a leitura atual. */
+(()=>{const fim=b=>b.en&&b.en.length?b.en[b.en.length-1][0]:null;let achou=false;
+  BK.forEach(b=>{const f=fim(b);if(b.d){b.s=f&&f<HOJE?"anteriores":"proximas";return}
+    if(f&&f<HOJE&&!achou)b.s="anteriores";else if(!achou){b.s="atual";achou=true}else b.s="proximas"})})();
+B=[BK.find(b=>b.s=="atual")||BK.filter(b=>b.s=="anteriores").slice(-1)[0],...BK.filter(b=>b.s=="anteriores").slice(-4).reverse()];
 const GR=[["atual","Leitura atual"],["proximas","Próximas leituras"],["anteriores","Leituras anteriores"]];
 const slug=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const rows=list=>{let h="";for(let i=0;i<list.length;i+=4){const r=list.slice(i,i+4);h+=`<div class="rack"><div class="books">${r.map(b=>`<a class="bk${b.d?" dsf":""}" href="#livro-${slug(b.t)}" aria-label="${b.t}, ${b.a}">${cv(b)}</a>`).join("")}</div><div class="board"></div></div>`}return h};
