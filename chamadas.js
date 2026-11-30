@@ -17,7 +17,7 @@ window.CHAMADAS = {
 
 "Gente Pobre": `A nossa primeira jornada mergulhará nas páginas de uma das mais comoventes e agudas estreias da literatura mundial:
 
-🎭 "GENTE POBRE" 🎭
+"GENTE POBRE"
 de Fiódor Dostoiévski
 
 Não é "apenas" um romance. É um mergulho epistolar no coração dos humildes, um retrato da dignidade na miséria, uma obra que lançou um dos maiores gigantes da literatura russa.
@@ -32,7 +32,7 @@ Encontro Gratuito`,
 "E Não Sobrou Nenhum": `Após nos aquecermos à fagulha das cartas comoventes trocadas entre Makar e Varvara, capazes de desafiar o gélido inverno de São Petersburgo em 1840, somos bruscamente convocados para uma ilha nevoenta e inóspita no Reino Unido de 1939. Lá, sob o olhar ausente de um anfitrião invisível, Mr. U. N. Owen, somos apresentados a dez estranhos, cada um carregando um passado tão sombrio quanto a tempestade que se avizinha.
 
 Nossa próxima leitura é:
-🔎 "E NÃO SOBROU NENHUM" 🔍
+"E NÃO SOBROU NENHUM"
 de Agatha Christie
 
 Venha bater um papo sobre este mistério!
@@ -41,13 +41,13 @@ Data e horário: 25 de janeiro (domingo) às 14h
 Local: [@sebo_araxa](https://www.instagram.com/sebo_araxa/) - R. Dom José Gaspar, 484 - Centro Araxá
 Encontro Gratuito`,
 
-"Os Irmãos Karamazov": `🔥 Desafio Fôlego Literário 🔥
+"Os Irmãos Karamazov": `Desafio Fôlego Literário
 
 Um desafio semestral para aqueles leitores que gostam de enfrentar calhamaços e obras complexas!
 
 Neste semestre começaremos pela última obra grande do escritor russo Fiódor Dostoiévski
 
-🎭 "Os Irmãos Karamázov" 🎭
+"Os Irmãos Karamázov"
 de Fiódor Dostoiévski
 
 Serão 4 encontros para discutir cada parte deste grande livro
@@ -72,7 +72,7 @@ Encontro Gratuito`,
 "Frankenstein": `A Ilha do Soldado, com seu último ato de vingança consumado, dissolve-se no nevoeiro. A justiça humana ali chegou ao fim. Mas, e se ao invés de dez estranhos, fossem apenas dois? Um criador e sua criação, pai e filho, ligados por um laço mais profundo que o ódio, trancados numa dança de fuga e perseguição que atravessa continentes? Bem-vindos ao nosso próximo destino: a gótica Europa do final do século XVIII, onde a vingança se transforma em reflexão sobre a vida, e o monstro mora dentro de nós.
 
 Nossa próxima leitura é:
-🧟‍♂️ "Frankenstein" 🧟‍♂️
+"Frankenstein"
 de Mary Shelley
 
 Venha bater um papo sobre este clássico!
@@ -84,7 +84,7 @@ Encontro Gratuito`,
 "Sobre os Ossos dos Mortos": `Deixamos para trás o gelo do Ártico e o drama filosófico de Victor Frankenstein e sua criatura, essa assombrosa reflexão sobre os limites da ciência e a solidão existencial. Mas e se o "monstro" não fosse uma criatura reanimada em laboratório, e sim a própria natureza silenciosa que nos cerca? E se o criador, agora, fosse um velho caçador e a vingança viesse de onde menos se espera? Preparem-se para descer do trenó de Walton e adentrar as florestas geladas da Polônia, num thriller ecológico onde os animais resolvem dar o troco.
 
 Nossa próxima leitura nos juntaremos com o [@clube_mulheridades](https://www.instagram.com/clube_mulheridades/) para enfrentar:
-🐕"SOBRE OS OSSOS DOS MORTOS"🐇
+"SOBRE OS OSSOS DOS MORTOS"
 de Olga Tokarczuk
 
 Venha bater um papo sobre esta autora premiada pelo prêmio Nobel!
@@ -97,7 +97,7 @@ Encontro Gratuito`,
 "Encontro Marcado": `Depois de percorrermos os planaltos gelados da Polônia sob a batuta astrológica e contestadora de Janina Duszejko, onde o sangue na neve denunciava uma justiça que o mundo prefere ignorar, somos subitamente arrancados do misticismo da natureza para a aridez da alma urbana. Cruzamos o oceano para encontrar o asfalto e as esquinas de uma Belo Horizonte de meados do século passado. Lá, em vez de segredos enterrados na floresta, deparamo-nos com as inquietações de Eduardo Marciano e seu trio de amigos — jovens poetas da vida real que, entre promessas de grandeza e a melancolia dos bares, tentam decifrar o enigma da própria existência. Abandonamos a busca pelos algozes dos mortos para mergulharmos na busca de um sentido para os vivos, no eterno e ansioso aguardo daquele que é, no fim das contas, o nosso único e verdadeiro encontro marcado.
 
 Nossa próxima leitura é
-🔺"O Encontro Marcado"🔺
+"O Encontro Marcado"
 de Fernando Sabino
 
 Venha bater um papo sobre esse clássico mineiro!
@@ -110,7 +110,7 @@ Encontro Gratuito`,
 "A Pista de Gelo": `Após deixarmos para trás os bares e as esquinas de Belo Horizonte, onde Eduardo Marciano e seus amigos ensaiavam um encontro marcado com o destino que nunca chega, somos lançados à costa deserta da Espanha, à cidade fantasma chamada Z. Lá, em vez de jovens poetas em crise existencial, encontramos exilados latino-americanos, europeus marginais e uma pista de gelo abandonada no meio da ruína. Três narradores — um escritor chileno dono de um bar, um poeta mexicano vigia de um camping e um funcionário público socialista catalão — se alternam para contar uma história de amor, fracasso e vingança, num romance de Roberto Bolaño onde o mistério importa menos do que o vazio deixado por ele. Se em Sabino a vida é uma espera resignada, em Bolaño a espera é um prelúdio para a catástrofe. Os personagens não debatem poesia ou o futuro; eles sobrevivem. E quando a morte aparece — e ela aparece, logo na primeira página — não é um acidente. É um crime. E o detetive? Ora, nós mesmos.
 
 Nossa próxima leitura é
-⛸️ "A Pista de Gelo" ⛸️
+"A Pista de Gelo"
 de Roberto Bolaño
 
 Venha bater um papo sobre um grande autor latino-americano!
@@ -125,7 +125,7 @@ Encontro Gratuito`,
 Aqui, a morte também ronda desde as primeiras páginas, mas ela não vem apenas na forma de um crime, ela vem como um fantasma que se recusa a ir embora ou como uma peste de insônia que apaga as memórias de uma cidade inteira. Se em Bolaño a espera era um prelúdio para o desastre iminente, na dinastia dos Buendía a espera é um ciclo eterno, uma roda do tempo que condena cada geração a repetir os mesmos erros, as mesmas paixões e a mesma e profunda solidão. Os personagens não estão mais fugindo da história; eles estão construindo a própria lenda. E o nosso papel como leitores? Bom, deixamos de ser os investigadores de um assassinato para nos tornarmos os cronistas de um século de assombros. Preparem-se: o gelo que o Bolaño nos deixou para decifrar agora vai derreter diante do olhar de Aureliano Buendía diante do pelotão de fuzilamento.
 
 Nossa próxima leitura é
-🐜 "Cem Anos de Solidão" 🐜
+"Cem Anos de Solidão"
 de Gabriel García Márquez
 
 Venha bater um papo sobre esse clássico da literatura mundial!
@@ -135,13 +135,13 @@ Horário: 14h
 Local: a divulgar
 Encontro Gratuito`,
 
-"História Secreta": `🔥 Desafio Fôlego Literário 🔥
+"História Secreta": `Desafio Fôlego Literário
 
 Um desafio semestral para aqueles leitores que gostam de enfrentar calhamaços e obras complexas!
 
 Neste semestre vamos navegar pela obra que inaugura o gênero Dark Academia!
 
-📜 "A História Secreta" 📜
+"A História Secreta"
 de Donna Tartt
 
 Serão 2 encontros para discutir cada parte deste grande livro
@@ -189,7 +189,7 @@ Encontro Gratuito`,
 "O Hobbit": `Então, num barco perdido que navegava sem mapa nem destino, atravessamos a névoa e chegamos às margens verdes de um mundo antigo. Lá, uma porta redonda se abre numa colina. Lá, um pequeno hobbit fumava seu cachimbo sem imaginar que a aventura bateria à sua porta. Se antes a vida real nos mostrava o peso dos nossos desejos e obsessões, agora o convite é outro: trocar as amarras pelo chamado da estrada, o tédio pela promessa da Montanha Solitária, os dramas da vida urbana pelo chamado da aventura. Abandonamos as amarras humanas para seguir Bilbo Bolseiro por trilhas de anões, magia e perigos ancestrais, descobrindo que, para nos libertarmos das gaiolas que construímos para nós mesmos, às vezes basta o gesto simples de dar o primeiro passo para fora de casa e encarar a sombra do nosso próprio dragão.
 
 Nossa próxima leitura é
-🐲 "O Hobbit" 🐲
+"O Hobbit"
 de J. R. R. Tolkien
 
 Venha bater um papo sobre esse marco da literatura de fantasia!
@@ -202,7 +202,7 @@ Encontro Gratuito`,
 "O Mestre e a Margarida": `Ao deixarem o aconchegante e inocente Condado, vocês chegaram à Moscou soviética nos anos 30 e aqui o inimigo não é tão previsível quanto um dragão cuspindo fogo sob uma montanha de ouro. Desculpem-me o mau jeito e permitam-me me apresentar: sou um homem de bom gosto e classe, há séculos caminho por aí com meu séquito. Não se preocupem com meu gato falante: tudo se resolve com um bom uísque. O velho Tolkien com seus ingênuos Hobbits iria querer minha derrota, mas aqui eu sou apenas um espectador da hipocrisia, da ganância e da pequenez humana. Aqui, onde a censura e a descrença reinam, há bruxas, um escritor queimando sua obra-prima, um pacto valendo a alma, um baile infernal e uma jornada, não por uma montanha de ouro, por algo raro de verdade: amar sem garantias. Espero que já tenham adivinhado meu nome... o prazer é sempre meu."
 
 Nossa próxima leitura é
-🍷 "O Mestre e a Margarida" 🍷
+"O Mestre e a Margarida"
 de Mikhail Bulgákov
 
 Venha bater um papo sobre esse marco da literatura soviética!
