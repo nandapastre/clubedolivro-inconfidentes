@@ -99,6 +99,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .bk.dsf{position:relative}.bk.dsf::after{content:"Fôlego";position:absolute;top:10px;left:-6px;background:var(--red);color:#fff;font:italic 800 13px/1 var(--tit);text-transform:uppercase;padding:4px 9px 3px}
 .books.empty{min-height:110px;align-items:center;justify-content:center}
 .back{display:inline-block;margin-bottom:18px;color:var(--blue);font-weight:600;text-decoration:none}
+.cham{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--red);padding:22px 26px;margin:28px 0 8px;line-height:1.6}.cham h2{margin:0 0 12px}.cham p{margin:0 0 14px}.cham p:last-child{margin:0}.cham a{color:var(--red)}
 .bp{display:grid;grid-template-columns:minmax(140px,220px) 1fr;gap:28px;align-items:start}
 .bpc .cover{box-shadow:8px 8px 0 var(--line)}
 .tagb{display:inline-block;background:var(--ink);color:var(--bg);font:600 12px var(--ui);padding:3px 10px;margin:6px 0 10px}
@@ -148,6 +149,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <main class="main" id="app" tabindex="-1"></main>
 </div>
 <script src="downloads.js"></script>
+<script src="chamadas.js"></script>
 <script>
 const N=[["","Início","M3 11l9-8 9 8M5 10v10h14V10"],["leituras","Leituras","M4 4h13a3 3 0 013 3v13H7a3 3 0 01-3-3zM4 17a3 3 0 013-3h13"],["encontros","Próximos encontros","M4 6h16v14H4zM4 10h16M8 3v4M16 3v4","Encontros"],["downloads","Downloads","M12 4v11M7 11l5 5 5-5M5 20h14"],["resenhas","Resenhas","M4 5h16v11H9l-5 4z"],["membros","Membros","M9 11a3 3 0 100-6 3 3 0 000 6zM3 20c0-3 3-5 6-5s6 2 6 5M17 11a2.5 2.5 0 100-5M17 15c2.5 0 4 1.7 4 4"],["sobre","Sobre o Clube","M12 3a9 9 0 100 18 9 9 0 000-18zM12 11v6M12 7.5v.5","Sobre"]];
 let B=[];
@@ -245,9 +247,12 @@ const DL=(window.DOWNLOADS||[]).map(e=>{const b=BK.find(x=>slug(x.t)==slug(e.liv
 const revCard=r=>`<article class="card"><span class="meta">${r.m} sobre <a href="#livro-${slug(r.b)}">${r.b}</a></span><h3 style="font-size:26px;margin:6px 0">${r.t}</h3><div class="stars">${"★".repeat(r.n)}${"☆".repeat(5-r.n)}</div><p style="margin:10px 0 0">${r.x}</p></article>`;
 const dlBtn=(d,i)=>{const r=d.rot[i]||"";return `<a class="btn${i?" k":""}" href="${d.files[i]}" download>${r?"Baixar "+r.charAt(0).toLowerCase()+r.slice(1):"Baixar"}</a>`};
 const dlCard=(d,full)=>`<article class="dc t-${d.c}"><div class="dth">${d.th.map((u,i)=>`<img src="${u}" alt="${d.tipo}${d.lv?" de "+d.lv:""}${d.rot[i]?", "+d.rot[i].toLowerCase():""}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${d.files[i]}'">`).join("")}</div><div><span class="meta">${d.f}</span><strong>${full&&d.lv?d.n+": "+d.lv:d.n}</strong><div class="acts">${d.files.map((_,i)=>dlBtn(d,i)).join("")}</div>${full&&d.b?`<a class="lk" href="#livro-${slug(d.b.t)}">Ver livro</a>`:""}</div></article>`;
+const CH=window.CHAMADAS||{},esc=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const chamada=t=>{const x=CH[t];if(!x)return "";return `<section class="cham"><h2>Chamada da leitura</h2>${x.trim().split(/\n\s*\n/).map(p=>"<p>"+esc(p).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\n/g,"<br>")+"</p>").join("")}</section>`};
 const bookPage=b=>{const rv=R.filter(r=>r.b==b.t),st={atual:"Leitura atual",proximas:"Próxima leitura",anteriores:"Leitura anterior"}[b.s];
 return `<div class="left"><a class="back" href="#leituras">Voltar às leituras</a>
 <section class="bp"><div class="bpc">${cv(b)}</div><div>${b.d?`<div class="meta">${b.d}</div>`:""}<span class="tagb">${st}</span><h1 class="pg" style="font-size:clamp(36px,6vw,60px)">${b.t}</h1><div class="ref" style="font-size:22px">${b.a}</div><p>${b.i}</p>${b.e?`<ul class="list">${b.e.map(m=>`<li>${m[1]?"✓ ":""}${m[0]}, sábado</li>`).join("")}</ul>`:""}</div></section>
+${chamada(b.t)}
 <div class="sh"><h2>Resenhas</h2><a href="#resenhas">Ver todas</a></div>
 <div class="rv2">${rv.length?rv.map(revCard).join(""):'<p class="meta">Ainda não há resenhas deste livro.</p>'}</div>
 <div class="sh"><h2>Downloads deste livro</h2><a href="#downloads">Ver todos</a></div>
