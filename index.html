@@ -161,7 +161,7 @@ const home=()=>`
   <section class="hero"><div class="dots"></div>
     <div class="ban"><h1><em>Clube de leitura</em><br>Inconfidentes</h1></div>
     <div class="tag ref">Literatura, história e boas conversas.</div>
-    <p>A leitura atual é ${B[0].t}, de ${B[0].a}.${ENC[0]&&!ENC[0].b?` Antes dela, em ${ENC[0].w.toLowerCase()}, o encontro é a ${ENC[0].t.charAt(0).toLowerCase()+ENC[0].t.slice(1)}.`:""}</p>
+    <p>A leitura atual é ${B[0].t}, de ${B[0].a}.${ENC[0]&&!ENC[0].b?` Antes dela, em ${ENC[0].w.toLowerCase()}, o encontro é a ${ENC[0].t.charAt(0).toLowerCase()+ENC[0].t.slice(1)}.`:""}${DA?` No Desafio Fôlego Literário, o livro do semestre é ${DA.t}, de ${DA.a}.`:""}</p>
     <div class="hacts"><a class="btn" href="https://ig.me/m/clubeinconfidentes" target="_blank" rel="noopener">Quero participar</a><a class="btn k" href="#livro-${slug(B[0].t)}">Ver leitura atual</a></div>
     <p class="join">Encontros presenciais em Araxá, MG. Todo mundo é <span style="white-space:nowrap">bem-vindo</span>: é só mandar uma DM no Instagram para entrar no grupo do WhatsApp.</p>
     <div class="stripes"></div>
@@ -180,6 +180,10 @@ const home=()=>`
   <div class="cur">${cv(B[0])}<div><h2>${B[0].t}</h2><div class="ref">${B[0].a}</div></div></div>
   <p>${B[0].i}</p>
   <a class="btn k" href="#livro-${slug(B[0].t)}">Ver o livro</a>
+${DA?`  <div class="sh"><h2>Desafio do semestre</h2></div>
+  <div class="cur">${cv(DA)}<div><h2>${DA.t}</h2><div class="ref">${DA.a}</div></div></div>
+  <p>${DA.i}</p>
+  <a class="btn k" href="#livro-${slug(DA.t)}">Ver o desafio</a>`:""}
   <div class="sh"><h2>Próximos encontros</h2><a href="#encontros">Ver todos</a></div>
   <ul class="enc">${ENC.slice(0,3).map(encRow).join("")}</ul>
 </aside>`;
@@ -235,9 +239,10 @@ const BK=[
 /* Situação automática de cada livro (s): quando passa o último encontro de um livro,
    ele vira "anteriores" e o próximo livro do mês vira a leitura atual. */
 (()=>{const fim=b=>b.en&&b.en.length?b.en[b.en.length-1][0]:null;let achou=false;
-  BK.forEach(b=>{const f=fim(b);if(b.d){b.s=f&&f<HOJE?"anteriores":"proximas";return}
+  let achouD=false;BK.forEach(b=>{const f=fim(b);if(b.d){if(f&&f<HOJE&&!achouD)b.s="anteriores";else if(!achouD){b.s="atual";achouD=true}else b.s="proximas";return}
     if(f&&f<HOJE&&!achou)b.s="anteriores";else if(!achou){b.s="atual";achou=true}else b.s="proximas"})})();
-B=[BK.find(b=>b.s=="atual")||BK.filter(b=>b.s=="anteriores").slice(-1)[0],...BK.filter(b=>b.s=="anteriores").slice(-4).reverse()];
+B=[BK.find(b=>b.s=="atual"&&!b.d)||BK.filter(b=>b.s=="anteriores").slice(-1)[0],...BK.filter(b=>b.s=="anteriores").slice(-4).reverse()];
+const DA=BK.find(b=>b.s=="atual"&&b.d);
 const GR=[["atual","Leitura atual"],["proximas","Próximas leituras"],["anteriores","Leituras anteriores"]];
 const slug=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const rows=list=>{let h="";for(let i=0;i<list.length;i+=4){const r=list.slice(i,i+4);h+=`<div class="rack"><div class="books">${r.map(b=>`<a class="bk${b.d?" dsf":""}" href="#livro-${slug(b.t)}" aria-label="${b.t}, ${b.a}">${cv(b)}</a>`).join("")}</div><div class="board"></div></div>`}return h};
@@ -263,7 +268,7 @@ const DS={"Os Irmãos Karamazov":["E Não Sobrou Nenhum","Frankenstein","Sobre o
 const bNav=b=>{const L=BK.filter(x=>!x.d==!b.d),i=L.indexOf(b),p=L[i-1],n=L[i+1],fb=t=>BK.find(x=>x.t==t),l=(x,c,t)=>`<a class="${c}" href="#livro-${slug(x.t)}"><span>${t}</span><strong>${x.t}</strong></a>`;
 let sw=null,st="";if(b.d){const m=(DS[b.t]||[]).map(fb).filter(Boolean)[0];if(m){sw=m;st="Leituras do mês no semestre"}}else{const k=Object.keys(DS).find(k=>DS[k].includes(b.t));if(k&&fb(k)){sw=fb(k);st="Desafio do semestre"}}
 return (p||n||sw)?`<nav class="bnav" aria-label="Navegar entre os livros">${p?l(p,"pv",b.d?"← Desafio anterior":"← Livro anterior"):""}${sw?l(sw,"sw",st):""}${n?l(n,"nx",b.d?"Próximo desafio →":"Próximo livro →"):""}</nav>`:""};
-const bookPage=b=>{const rv=R.filter(r=>r.b==b.t),st={atual:"Leitura atual",proximas:"Próxima leitura",anteriores:"Leitura anterior"}[b.s];
+const bookPage=b=>{const rv=R.filter(r=>r.b==b.t),st={atual:b.d?"Desafio do semestre":"Leitura atual",proximas:"Próxima leitura",anteriores:"Leitura anterior"}[b.s];
 return `<div class="left"><a class="back" href="#leituras">Voltar às leituras</a>
 ${bNav(b)}<section class="bp"><div class="bpc">${cv(b)}</div><div>${b.d?`<div class="meta">${b.d}</div>`:""}<span class="tagb">${st}</span><h1 class="pg" style="font-size:clamp(36px,6vw,60px)">${b.t}</h1><div class="ref" style="font-size:22px">${b.a}</div><p>${b.i}</p>${b.en?`<ul class="list">${b.en.map((m,k)=>`<li>${m[0]<HOJE?"✓ ":""}${b.en.length>1?(k+1)+"º encontro: ":"Encontro: "}${encTxt(m)}</li>`).join("")}</ul>`:""}</div></section>
 ${chamada(b.t)}
